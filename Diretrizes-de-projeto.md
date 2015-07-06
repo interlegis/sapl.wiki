@@ -10,4 +10,4 @@ Usar:
 
 A defir:
 * O que usar para API Rest. O colab usou [django-tastypie](https://django-tastypie.readthedocs.org/en/latest/)
-* O que usar para automatizar forms de busca. Testar [django-filter](http://django-filter.readthedocs.org/en/latest/index.html)
+* O que usar para fazer forms de busca mais facilmente. Testar [django-filter](http://django-filter.readthedocs.org/en/latest/index.html)
