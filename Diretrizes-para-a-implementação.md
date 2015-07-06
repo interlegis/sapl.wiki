@@ -1,4 +1,4 @@
-## Diretrizes gerais de projeto para a versão 3.1
+## Diretrizes gerais para a implementação para a versão 3.1
 
 Reproduzir exatamente (ou o mais próximo possível) a funcionalidade existente. As melhorias serão feitas nas versões a partir da 3.2
 
