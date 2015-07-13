@@ -25,7 +25,7 @@ Reproduzir exatamente (ou o mais próximo possível) a funcionalidade existente.
 
 ### A definir
 
-* O que usar para API Rest. O Colab usou [django-tastypie](https://django-tastypie.readthedocs.org/en/latest/)
+* O que usar para API Rest. Provavelmente usaremnos o [django-rest-framework](http://www.django-rest-framework.org/). O Colab usou [django-tastypie](https://django-tastypie.readthedocs.org/en/latest/)
 * O que usar para fazer forms de busca mais facilmente. Testar [django-filter](http://django-filter.readthedocs.org/en/latest/index.html)
 
 ### Idioma
