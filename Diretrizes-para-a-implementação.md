@@ -14,7 +14,8 @@ Reproduzir exatamente (ou o mais próximo possível) a funcionalidade existente.
 * (...Usar um ramo novo para cada feature significativo? ...Talvez)
 * Antes de `git commit`, sempre:
   - Rodar `./manage.py check`
-  - Rodar testes
+  - Rodar testes com `py.test`
+    * **Importante**: Para que os testes rodem é necessário que o usuário `sapl` tenha a permissão `create database` no postgres)
 
 ### Componentes
 
