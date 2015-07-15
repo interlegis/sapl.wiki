@@ -24,6 +24,10 @@ Instalar as seguintes dependências de sistema (no Ubuntu):
 
         pip install -r requirements/dev-requirements.txt
 
+* Configurar o [PostgreSQL](https://help.ubuntu.com/community/PostgreSQL),
+  criando um banco "sapl" com owner "sapl" e senha "sapl" (do owner).
+
+* Restaurar o dump do banco de desenvolvimento.
 
 ### Boas práticas
 
