@@ -59,7 +59,6 @@ Instalar as seguintes dependências de sistema (no Ubuntu):
 ### Componentes
 
 * Bootstrap para templates (ter sempre dispositivos móveis e acessibilidade em mente)
-* [Django Vanilla Views](http://django-vanilla-views.org) para views (e function based views para os casos mais simples)
 * Urls semânticas
 * [django-crispy-forms](http://django-crispy-forms.readthedocs.org/en/latest/) para forms com diagramação com Bootstrap
 
