@@ -6,7 +6,7 @@ Once accepted, readily start to translate on the service itself. To see your tra
 
 * Install [Transifex Client](http://docs.transifex.com/client/config/)
 
-* Pull and push translations on the local project using `tx pull` and `tx push`.
+* [Pull translations](http://docs.transifex.com/client/pull/) or [push translations](http://docs.transifex.com/client/push/) using the client.
 
     
 
