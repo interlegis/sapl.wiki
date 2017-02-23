@@ -15,9 +15,9 @@ TBD
 
 TBD
 
-#### 4. Como faço pra logar no sistema de testes?
+#### 4. Como faço pra logar no ambiente de desenvolvimento do SAPL 3.1?
 
-TBD
+Acesse a página https://github.com/interlegis/sapl/blob/master/docs/instacao31.rst e as instruções, assim como as senhas estão na seção entitulada _"Instruções para criação do super usuário e de usuários de testes"_.
 
 #### 5. Mas como faço para criar um usuario para testes, e contribuir com o BETA ?
 
