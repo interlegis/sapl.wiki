@@ -3,9 +3,9 @@
 
 #### 1. Seria possivel ter uma plataforma teste do SAPL 3.1, para que eu possa testa-lo antes de migrar para essa versão? Como devo proceder? 
 
-O sistema está disponível aqui: https://www.github.com/interlegis/sapl
+O sistema está disponível para download (código fonte) aqui: https://www.github.com/interlegis/sapl
 
-Siga as instruções deste README.rst disponível na pasta principal.​
+Siga as instruções deste README.rst, disponível na pasta principal, para instalação e configuração.
 
 
 #### 2. Esta base pode ser alimentada para testes ?
