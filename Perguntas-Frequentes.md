@@ -5,7 +5,7 @@
 
 O sistema está disponível aqui: https://www.github.com/interlegis/sapl
 
-Siga as instruções deste README.rst: https://www.github.com/interlegis/sapl/blob/master/README.rst​
+Siga as instruções deste README.rst disponível na pasta principal.​
 
 
 #### 2. Esta base pode ser alimentada para testes ?
