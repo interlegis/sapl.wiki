@@ -44,4 +44,8 @@ Tutorial disponível em https://www.github.com/interlegis/sapl/blob/master/docs/
 
 Vc pode abrir uma issue em https://github.com/interlegis/sapl/issues para as sugestões de funcionalidades e/ou bugs identificados. **Verifique se já não existe uma issue aberta para evitar issues duplicadas**. Caso não tenhamos tempo de implementar para a versão 3.1 poderemos fazê-lo em versões futuras. Ou melhor ainda, você pode contribuir um Pull Request que implementa essa funcionalidade ou conserta esse bug, além de abrir a issue!
 
+#### 11. Quando teremos oficina de SAPL 3.1?
+
+TDB
+
 Muito obrigado! 
