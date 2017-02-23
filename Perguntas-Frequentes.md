@@ -38,3 +38,9 @@ Nesse caso, acesse https://github.com/interlegis/sapl/issues e procure um ticket
 #### 9. Qual o procedimento para migrar o banco de dados do SAPL 2.5 para o SAPL 3.1?
 
 TBD
+
+### 10. Identifiquei um erro e/ou gostaria que a funcionalidade ___ fosse implementada no SAPL 3.1, como proceder?
+
+Vc pode abrir uma issue em https://github.com/interlegis/sapl/issues para as sugestões de funcionalidades e/ou bugs identificados. **Verifique se já não existe uma issue aberta para evitar issues duplicadas**. Caso não tenhamos tempo de implementar para a versão 3.1 poderemos fazê-lo em versões futuras. Ou melhor ainda, você pode contribuir um Pull Request que implementa essa funcionalidade ou conserta esse bug, além de abrir a issue!
+
+Muito obrigado! 
