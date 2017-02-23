@@ -3,9 +3,10 @@
 
 #### 1. Seria possivel ter uma plataforma teste do SAPL 3.1, para que eu possa testa-lo antes de migrar para essa versão? Como devo proceder? 
 
-O sistema está disponível aqui: https://github.com/interlegis/sapl
+O sistema está disponível aqui: https://www.github.com/interlegis/sapl
 
-Siga as instruções deste README: https://github.com/interlegis/sapl/blob/master/README.rst​
+Siga as instruções deste README.rst: https://www.github.com/interlegis/sapl/blob/master/README.rst​
+
 
 #### 2. Esta base pode ser alimentada para testes ?
 
@@ -17,7 +18,7 @@ TBD
 
 #### 4. Como faço pra logar no ambiente de desenvolvimento do SAPL 3.1?
 
-Acesse a página https://github.com/interlegis/sapl/blob/master/docs/instacao31.rst e as instruções, assim como as senhas estão na seção entitulada _"Instruções para criação do super usuário e de usuários de testes"_.
+Acesse a página https://www.github.com/interlegis/sapl/blob/master/docs/instacao31.rst e as instruções, assim como as senhas estão na seção entitulada _"Instruções para criação do super usuário e de usuários de testes"_.
 
 #### 5. Mas como faço para criar um usuario para testes, e contribuir com o BETA ?
 
@@ -37,7 +38,7 @@ Nesse caso, acesse https://github.com/interlegis/sapl/issues e procure um ticket
 
 #### 9. Qual o procedimento para migrar o banco de dados do SAPL 2.5 para o SAPL 3.1?
 
-Tutorial disponível em https://github.com/interlegis/sapl/blob/master/docs/importacao_25_31.rst
+Tutorial disponível em https://www.github.com/interlegis/sapl/blob/master/docs/importacao_25_31.rst
 
 #### 10. Identifiquei um erro e/ou gostaria que a funcionalidade ___ fosse implementada no SAPL 3.1, como proceder?
 
