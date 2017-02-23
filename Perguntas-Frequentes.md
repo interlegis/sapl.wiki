@@ -10,7 +10,7 @@ Siga as instruções deste README.rst: https://www.github.com/interlegis/sapl/bl
 
 #### 2. Esta base pode ser alimentada para testes ?
 
-TBD
+Sim. Inclusive, encorajamos que os usuários testem com dados importados do SAPL 2.5, seguindo as instruções disponíveis em https://www.github.com/interlegis/sapl/blob/master/docs/importacao_25_31.rst 
 
 #### 3. Como posso visualizar a versão de votação eletrônica, no SAPL demo?
 
