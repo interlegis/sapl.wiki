@@ -46,6 +46,10 @@ Vc pode abrir uma issue em https://github.com/interlegis/sapl/issues para as sug
 
 #### 11. Quando teremos oficina de SAPL 3.1?
 
+TBD
+
+#### 12. Por que não é possivel ao parlamentar votar interativamente na modalidade 'votação secreta'?
+
 TDB
 
 Muito obrigado! 
