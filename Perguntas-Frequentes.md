@@ -60,4 +60,10 @@ TBD
 
 TDB
 
+#### 13. O SAPL 3.1 implementa assinatura digital? Quando vocês pretendem implementar esse requisito?
+
+**Infelizmente**, não dispomos desta funcionalidade. A implementação de assinatura digital é um projeto de considerável complexidade, pois envolve não somente a parte de codificação, mas também a infraestrutura implantada. Desta forma, não iremos priorizar esta tarefa tão cedo, mas definitivamente faz parte de nosso planos futuros. Só não podemos prometer uma data, visto que estamos centrados em reescrever o SAPL 2.5 em outra plataforma/banco/etc. Assim, se não existe no SAPL 2.5 não iremos trabalhar nessa issue por enquanto.
+
+**Se você ou alguém mais quiser propor uma solução de assinatura digital dentro do SAPL e submeter o código como Pull Request teremos enorme prazer em integrá-lo ao sistema o mais rápido possível. Ajudas são sempre bem vindas!**
+
 Muito obrigado! 
