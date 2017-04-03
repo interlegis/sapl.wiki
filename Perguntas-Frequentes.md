@@ -34,7 +34,7 @@ TBD
 
 #### 6. Qual é a previsão para o 3.1 estar disponivel com hospedagem no Interlegis?
 
-TBD
+Ainda primeiro semestre de 2017, mas não temos como precisar uma data ainda.
 
 #### 7. A funcionalidade _____ do SAPL 3.0 não se encontra na versão 3.1
 
