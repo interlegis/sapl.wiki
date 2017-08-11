@@ -81,6 +81,10 @@ Acesse o link <link_pagina_inicial_SAPL>/admin do seu SAPL e entre como administ
 
 Para criar um super usuário, acesse a página https://www.github.com/interlegis/sapl/blob/master/docs/instacao31.rst e siga as instruções em _"Instruções para criação do super usuário e de usuários de testes"_.
 
+#### 17. Não gera o pdf do resumo da sessão plenária (ou qualquer outro relatório)
+
+Esse erro ocorre porque a configuração da casa legislativa não foi realizada. Acesse Tabelas Auxiliares -> Configurações Gerais -> Casa Legislativa e configure os dados da casa legislativa.
+
 
 **Se você ou alguém mais quiser propor uma solução de assinatura digital dentro do SAPL e submeter o código como Pull Request teremos enorme prazer em integrá-lo ao sistema o mais rápido possível. Ajudas são sempre bem vindas!**
 
