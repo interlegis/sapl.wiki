@@ -1,5 +1,27 @@
 # Instruções para Importação da base mysql 2.5
 
+O processo de migração do SAPL 2.5 para SAPL 3.1 é dividido em 4* sub tarefas:
+
+*_É extremamente recomendável que durante o processo de migração o banco de dados do SAPL 2.5 (produção) esteja em modo 'read-only'_
+
+
+* Alterar banco de dados 2.5 (produção) para read-only [(link para solução)](https://support.scalearc.com/kb/articles/how-to-set-a-mysql-database-to-read-only-mode).
+
+* Migração da base de Dados;
+* Migração de Documentos;
+* Migração de usuários;
+
+A imagem abaixo detalha o fluxo de tarefas a ser seguida na migração do SAPL.
+[[/images/processo_migracao_sapl.png|Processo de Migração SAPL 2.5 para SAPL 3.1]]
+
+
+## Migração de Dados do sapl 2.5
+
+* Gerar dump da base de dados sapl 2.5 mysql.
+* Restaurar Base de dados Localmente (em uma máquina diferente da máquina de produção)
+* iniciar migração de dados
+* Gerar dump da base de dados migrada sapl 3.1 postgres.
+
 Para entrar no ambiente virtual::
 ```
 workon sapl
