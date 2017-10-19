@@ -14,6 +14,7 @@ O processo de migração do SAPL 2.5 para SAPL 3.1 é dividido em 4* sub tarefas
 A imagem abaixo detalha o fluxo de tarefas a ser seguida na migração do SAPL.
 [[/images/processo_migracao_sapl.png|Processo de Migração SAPL 2.5 para SAPL 3.1]]
 
+[Imagem Expandida](https://raw.githubusercontent.com/wiki/interlegis/sapl/images/processo_migracao_sapl.png)
 
 ## Migração de Dados do sapl 2.5
 
