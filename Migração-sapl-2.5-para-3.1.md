@@ -32,7 +32,11 @@ Instalar Dependências::
 ```
 pip3 install -r requirements/migration-requirements.txt
 ```
-Criar um arquivo sapl/legacy/.env com o seguinte conteúdo (parametros de acesso ao banco 2.5)::
+Criar um arquivo /var/interlegis/sapl/sapl/legacy/.env
+```
+nano /var/interlegis/sapl/sapl/legacy/.env
+```
+com o seguinte conteúdo (parametros de acesso ao banco 2.5):
 ```
 DATABASE_URL_FONTE = mysql://[usuario do mysql]:[senha do myuysql]@[host]:[porta]/[banco]
 ```
