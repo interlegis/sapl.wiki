@@ -5,6 +5,9 @@
 **Configuração do Ambiente de Desenvolvimento**
 * **[[Development Environment Setup]]**  
 ----
+**Ambientes de Produção Testados por colaboradores da comunidade GITEC**
+* **[[Instalação em servidor de Produção]]**  
+----
 **Tradução (internacionalização)**
 * **[[Instructions for Translators]]** 
 ----
