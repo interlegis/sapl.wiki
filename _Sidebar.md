@@ -6,7 +6,7 @@
 * **[[Development Environment Setup]]**  
 ----
 **Ambientes de Produção Testados por colaboradores da comunidade GITEC**
-* **[[Instalação em servidor de Produção]]**  
+* **[[Ambiente de Produção proposto por Franca - São Paulo]]**  
 ----
 **Tradução (internacionalização)**
 * **[[Instructions for Translators]]** 
