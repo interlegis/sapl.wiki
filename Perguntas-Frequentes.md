@@ -12,7 +12,7 @@ Faça um clone git utilizando o comando:
 git clone https://github.com/interlegis/sapl.git --branch master
 ```
 
-#### 1. Seria possível ter uma plataforma teste do SAPL 3.1, para que eu possa testá-lo antes de migrar para essa versão? Como devo proceder? 
+#### 1. Seria possível ter uma plataforma teste do SAPL 3.1 para que eu possa testá-lo antes de migrar para essa versão? Como devo proceder? 
 
 O sistema está disponível para download (código fonte) aqui: https://www.github.com/interlegis/sapl
 
@@ -23,15 +23,15 @@ Siga as instruções deste [README](https://github.com/interlegis/sapl/blob/mast
 
 Sim. Encorajamos que os usuários testem com dados importados do SAPL 2.5, seguindo as instruções disponíveis em https://www.github.com/interlegis/sapl/blob/master/docs/importacao_25_31.rst 
 
-#### 3. Como posso visualizar a versão de votação eletrônica, no SAPL demo?
+#### 3. Como posso visualizar a versão de votação eletrônica no SAPL demo?
 
 TBD
 
 #### 4. Como faço pra logar no ambiente de desenvolvimento do SAPL 3.1?
 
-Acesse a página https://www.github.com/interlegis/sapl/blob/master/docs/instacao31.rst e as instruções, assim como as senhas estão na seção entitulada _"Instruções para criação do super usuário e de usuários de testes"_.
+Acesse a página https://www.github.com/interlegis/sapl/blob/master/docs/instalacao31.rst e as instruções, assim como as senhas, estão na seção entitulada _"Instruções para criação do super usuário e de usuários de testes"_.
 
-#### 5. Mas como faço para criar um usuário para testes, e contribuir com o BETA ?
+#### 5. Mas como faço para criar um usuário para testes e contribuir com o BETA?
 
 TBD
 
@@ -39,11 +39,11 @@ TBD
 
 O SAPL 3.1 já está disponível para novas hospedagens!
 
-#### 7. A funcionalidade _____ do SAPL 3.0 não se encontra na versão 3.1
+#### 7. A funcionalidade _____ do SAPL 3.0 não se encontra na versão 3.1...
 
 O SAPL 3.1 é uma reescrita *completa* do SAPL 2.5 + painel eletrônico. Isso foi uma decisão de projeto desde o início, pois a intenção é migrar os SAPL 2.5 para 3.1. Esperamos migrar as funcionalidades do 3.0 para o 3.1, mas nossa prioridade é estabilizar o SAPL 3.1 antes.
 
-#### 8. A funcionalidade ____ do SAPL 2.5 não se encontra na versão 3.1
+#### 8. A funcionalidade ____ do SAPL 2.5 não se encontra na versão 3.1...
 
 Nesse caso, acesse [ISSUES](https://github.com/interlegis/sapl/issues) e procure um ticket que descreva esse problema e nos informe da urgência de consertar/adicionar esse requisito.  Caso não haja um ticket referente ao problema, por favor, [abra um ticket](https://github.com/interlegis/sapl/issues/new) com título e descrição da forma mais completa e clara possível para que possamos trabalhar nisso ([Veja esse exemplo de ticket](https://github.com/interlegis/sapl/issues/1345)).
 
@@ -51,7 +51,7 @@ Nesse caso, acesse [ISSUES](https://github.com/interlegis/sapl/issues) e procure
 
 Abra um pedido de migração em https://suporte.interlegis.leg.br e migraremos seu sapl 2.5 para a nova versão. 
 
-#### 10. Identifiquei um erro e/ou gostaria que a funcionalidade ___ fosse implementada no SAPL 3.1, como proceder?
+#### 10. Identifiquei um erro e/ou gostaria que a funcionalidade ___ fosse implementada no SAPL 3.1. Como proceder?
 
 Vc pode abrir uma issue em [ISSUES](https://github.com/interlegis/sapl/issues) para as sugestões de funcionalidades e/ou bugs identificados. **Verifique se já não existe uma issue aberta para evitar issues duplicadas**. Caso não tenhamos tempo de implementar para a versão 3.1 poderemos fazê-lo em versões futuras. Ou melhor ainda, você pode contribuir um Pull Request que implementa essa funcionalidade ou consertar esse bug, além de abrir a issue!
 
@@ -65,7 +65,7 @@ TDB
 
 #### 13. O SAPL 3.1 implementa assinatura digital? Quando vocês pretendem implementar esse requisito?
 
-**Infelizmente**, não dispomos desta funcionalidade. A implementação de assinatura digital é um projeto de considerável complexidade, pois envolve não somente a parte de codificação, mas também a infraestrutura implantada. Desta forma, não iremos priorizar esta tarefa tão cedo, mas definitivamente faz parte de nosso planos futuros. Só não podemos prometer uma data, visto que estamos centrados em reescrever o SAPL 2.5 em outra plataforma/banco de dados/etc. Assim, se não existe no SAPL 2.5 não iremos trabalhar nessa funcionalidade por enquanto.
+**Infelizmente** não dispomos desta funcionalidade. A implementação de assinatura digital é um projeto de considerável complexidade, pois envolve não somente a parte de codificação, mas também a infraestrutura implantada. Desta forma, não iremos priorizar esta tarefa tão cedo, mas definitivamente faz parte de nosso planos futuros. Só não podemos prometer uma data, visto que estamos centrados em reescrever o SAPL 2.5 em outra plataforma/banco de dados/etc. Assim, se não existe no SAPL 2.5 não iremos trabalhar nessa funcionalidade por enquanto.
 
 #### 14. Está disponível o manual do SAPL 3.1?
 
@@ -79,7 +79,7 @@ As Casas Legislativas que solicitarem *novos* sistemas a partir de julho de 2017
 
 Acesse o link <link_pagina_inicial_SAPL>/admin do seu SAPL e entre como administrador (você vai precisar criar um super usuário para acessar como administrador).
 
-Para criar um super usuário, acesse a página https://www.github.com/interlegis/sapl/blob/master/docs/instacao31.rst e siga as instruções em _"Instruções para criação do super usuário e de usuários de testes"_.
+Para criar um super usuário, acesse a página https://www.github.com/interlegis/sapl/blob/master/docs/instalacao31.rst e siga as instruções em _"Instruções para criação do super usuário e de usuários de testes"_.
 
 #### 17. Não gera o pdf do resumo da sessão plenária (ou qualquer outro relatório), aparece erro 404.
 
