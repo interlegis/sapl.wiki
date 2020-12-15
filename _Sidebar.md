@@ -2,6 +2,9 @@
 * **[[Home]]**
 * **[[Perguntas Frequentes]]** 
 ----
+**Instalação do SAPL 3.1 com Docker**
+* **[[Roteiro de Instalação do SAPL 3.1 Utilizando Docker]]**  
+----
 **Configuração do Ambiente de Desenvolvimento**
 * **[[Development Environment Setup]]**  
 ----
