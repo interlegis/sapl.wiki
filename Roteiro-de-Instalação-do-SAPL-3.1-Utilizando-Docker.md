@@ -70,9 +70,10 @@ cd sapl31
     ```  
     O retorno do comando acima, caso o Docker esteja devidamente instalado será algo como:
     ```bash
-    CONTAINER ID        IMAGE                         COMMAND                  CREATED             STATUS              PORTS                    NAMES
-    a7a3aa1fe6a9        interlegis/sapl:3.1.10-BETA   "/var/interlegis/s..."   2 days ago          Up 2 minutes        0.0.0.0:80->80/tcp       sapl31_sapl_1
-    900730bfde9e        postgres                      "docker-entrypoint..."   2 days ago          Up 2 minutes        0.0.0.0:5532->5432/tcp   sapl31_sapldb_1
+    CONTAINER ID   IMAGE                          COMMAND                  CREATED          STATUS          PORTS                         NAMES
+    9b66944f5a4f   interlegis/sapl:3.1.161-RC20   "/var/interlegis/sap…"   10 minutes ago   Up 10 minutes   0.0.0.0:80->80/tcp, 443/tcp   sapl
+    046abc2ea8df   postgres:10.5-alpine           "docker-entrypoint.s…"   10 minutes ago   Up 10 minutes   0.0.0.0:5433->5432/tcp        postgres
+    5c79c6343dc3   solr:8.3                       "docker-entrypoint.s…"   10 minutes ago   Up 10 minutes   0.0.0.0:8983->8983/tcp        solr
     ```  
 
 6) **Caso necessário, veja os logs.**
