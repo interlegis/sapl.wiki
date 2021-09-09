@@ -14,5 +14,8 @@
 **Tradução (internacionalização)**
 * **[[Instructions for Translators]]** 
 ----
+**Migração para SAPL 3.1**
+* **[[Migração sapl 2.5 para 3.1]]**
+----
 **Documentação**
 * **[[Modelos Predefinidos - Rascunho sobre Textos Articulados]]**
