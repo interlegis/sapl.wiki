@@ -52,7 +52,7 @@ Antes de iniciar o processo de instalação via **Docker** tenha certeza de que:
     ```  
     3.2) Ainda no terminal e continuando como usuário **root**, e utilizando seu editor favorito (Vi, vim , nano, emacs, etc), copie e cole o conteúdo abaixo do link abaixo e o salve com o nome **docker-compose.yml** dentro da pasta sapl31, que foi criada anteriormente.  
 
-    [https://raw.githubusercontent.com/interlegis/sapl/3.1.x/docker/docker-compose.yml](https://raw.githubusercontent.com/interlegis/sapl/3.1.x/docker/docker-compose.yml)  
+    [https://raw.githubusercontent.com/interlegis/sapl/3.1.x/docker/docker-compose.yaml](https://raw.githubusercontent.com/interlegis/sapl/3.1.x/docker/docker-compose.yaml)  
 
 4) **Ainda no terminal e continuando como usuário root, entre na pasta onde se encontra o arquivo que foi salvo acima, digitando o comando abaixo:**
 ```bash
