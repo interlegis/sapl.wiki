@@ -12,7 +12,7 @@ No docker hub: [https://hub.docker.com/r/interlegis/sapl](https://hub.docker.com
 
 Antes de iniciar o processo de instalação via **Docker** tenha certeza de que:
 
-* A arquitetura do do linux do host (servidor/pc/vm/host) onde será instalado é de 64 bits;
+* A arquitetura do linux do host (servidor/pc/vm/host) onde será instalado é de 64 bits;
 * Que a versão do kernel do linux do host é igual ou superior a 3.10;
 * Que a porta 80 não esteja sendo utilizada por outra aplicação/serviço;
 * Que a porta 5432 não esteja sendo utilizada por outra aplicação/serviço.
@@ -35,56 +35,44 @@ Antes de iniciar o processo de instalação via **Docker** tenha certeza de que:
     CONTAINER ID        IMAGE               COMMAND             CREATED         STATUS              PORTS               NAMES
     ```  
 
-2) **Instalação do Docker compose:**  
-    2.1) Ainda no terminal e continuando como usuário **root**, execute o comando abaixo para instalar o Docker Compose em sua máquina:
-    ```bash
-    curl -L https://github.com/docker/compose/releases/download/1.25.5/docker-compose-`uname -s`-`uname -m` > /usr/local/bin/docker-compose
-    ```  
-    2.2) Ainda no terminal e continuando como usuário **root**, digite o comando abaixo para dar permissão de execução ao Docker Compose:
-    ```bash
-    chmod +x /usr/local/bin/docker-compose
-    ```  
 
-3) **Salve o docker-compose.yml**
-    3.1) Ainda no terminal e continuando como usuário **root**, digite o comando abaixo e crie uma pasta para armazenar o arquivo **docker-compose.yml**?
+2) **Salve o docker-compose.yaml**   
+    2.1) Ainda no terminal e continuando como usuário **root**, digite o comando abaixo e crie e acesse uma pasta para armazenar o arquivo **docker-compose.yaml**?
     ```bash
     mkdir sapl31
+    cd sapl31
     ```  
-    3.2) Ainda no terminal e continuando como usuário **root**, e utilizando seu editor favorito (Vi, vim , nano, emacs, etc), copie e cole o conteúdo abaixo do link abaixo e o salve com o nome **docker-compose.yml** dentro da pasta sapl31, que foi criada anteriormente.  
+    2.2) Ainda no terminal e continuando como usuário **root**, e utilizando seu editor favorito (Vi, vim , nano, emacs, etc), copie e cole o conteúdo abaixo do link abaixo e o salve com o nome **docker-compose.yaml** dentro da pasta sapl31, que foi criada anteriormente.  
 
     [https://raw.githubusercontent.com/interlegis/sapl/3.1.x/docker/docker-compose.yaml](https://raw.githubusercontent.com/interlegis/sapl/3.1.x/docker/docker-compose.yaml)  
 
-4) **Ainda no terminal e continuando como usuário root, entre na pasta onde se encontra o arquivo que foi salvo acima, digitando o comando abaixo:**
-```bash
-cd sapl31
-```
 
-5) **Rode o Docker compose**:
-    5.1) Ainda no terminal e continuando como usuário **root**, rode o comando abaixo:
+3) **Rode o Docker compose**:
+    3.1) Ainda no terminal e continuando como usuário **root**, rode o comando abaixo:
     ```bash
-    docker-compose up -d
+    docker compose up -d
     ```  
-    5.2) Verifique se o Docker foi devidamente instalado, digitando o seguinte domando no terminal:
+    3.2) Verifique se o Docker foi devidamente instalado, digitando o seguinte domando no terminal:
     ```bash
     docker ps
     ```  
     O retorno do comando acima, caso o Docker esteja devidamente instalado será algo como:
     ```bash
     CONTAINER ID   IMAGE                          COMMAND                  CREATED          STATUS          PORTS                         NAMES
-    9b66944f5a4f   interlegis/sapl:3.1.161-RC20   "/var/interlegis/sap…"   10 minutes ago   Up 10 minutes   0.0.0.0:80->80/tcp, 443/tcp   sapl
+    9b66944f5a4f   interlegis/sapl:3.1.163-RC21   "/var/interlegis/sap…"   10 minutes ago   Up 10 minutes   0.0.0.0:80->80/tcp, 443/tcp   sapl
     046abc2ea8df   postgres:10.5-alpine           "docker-entrypoint.s…"   10 minutes ago   Up 10 minutes   0.0.0.0:5433->5432/tcp        postgres
-    5c79c6343dc3   solr:8.3                       "docker-entrypoint.s…"   10 minutes ago   Up 10 minutes   0.0.0.0:8983->8983/tcp        solr
+    5c79c6343dc3   solr:8.11                      "docker-entrypoint.s…"   10 minutes ago   Up 10 minutes   0.0.0.0:8983->8983/tcp        solr
     ```  
 
-6) **Caso necessário, veja os logs.**
+4) **Caso necessário, veja os logs.**
 
 Caso precise ver o que está acontecendo, rode o comando abaixo:
 
 ```bash
-docker-compose logs -f
+docker compose logs -f
 ```
 
-## Explicação do arquivo docker-compose.yml
+## Explicação do arquivo docker-compose.yaml
 Parâmetros utilizados:
 
 1) **Image**
@@ -113,4 +101,4 @@ Dica: caso a porta "80" já esteja sendo utilizada no seu host, você irá modif
 
 5) **Services**
 
-Tem-se dois serviços rodando com este docker-compose: uma imagem do postgres funcionando como banco de dados do SAPL e uma imagem do SAPL que é a própria aplicação.
+Tem-se três serviços rodando com este docker compose: uma imagem do solr; uma imagem do postgres funcionando como banco de dados do SAPL; e uma imagem do SAPL que é a própria aplicação.
